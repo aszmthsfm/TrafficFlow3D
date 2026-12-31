@@ -15,7 +15,7 @@
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="Configuration">
     <ConfigurationType>Application</ConfigurationType>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <UseDebugLibraries>true</UseDebugLibraries>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
@@ -62,7 +62,6 @@
     <ClCompile Include="InfoPanel.cpp" />
     <ClCompile Include="MapCamera.cpp" />
     <ClCompile Include="MapRenderer.cpp" />
-    <ClCompile Include="reportuse.cpp" />
     <ClCompile Include="RoadNetworkLoader.cpp" />
     <ClCompile Include="SimulationLoader.cpp" />
     <QtRcc Include="QtWidgetsApplication1.qrc" />

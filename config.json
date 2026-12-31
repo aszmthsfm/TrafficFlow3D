@@ -2,27 +2,26 @@
   "window": {
     "width": 1600,
     "height": 900,
-    "title": "SUMO Dashboard (Configured)"
+    "title": "TrafficFlow 3D - Qt6 & OpenGL Traffic Simulation Visualizer"
   },
   "simulation": {
     "targetFPS": 5,
-    "vehicleCount": 20
-  },
-  "vehicle": {
-    "length": 5.0,
-    "width": 2.0,
-    "minSpeed": 0.8,
-    "maxSpeed": 1.5,
-    "colors": [ "#FF0000", "#0000FF", "#008000", "#00FFFF", "#FF00FF", "#FFFF00", "#8B0000" ]
+    "dataDir": "Json",
+    "frameIntervalSec": 0.2,
+    "enableGhostPrediction": false,
+    "maxGhostFrames": 5
   },
   "map": {
     "netFilePath": "road.net.xml",
-    "backgroundColor": "#D9EDD9",
+    "asphaltTexturePath": "assets/asphalt.jpg",
+    "carModelPath": "assets/car.obj",
+    "busModelPath": "assets/bus.obj",
+    "backgroundColor": "#E8F1EC",
     "junctionColor": "#808080",
     "internalLaneColor": "#99CC99",
-    "roadColor": "#999999",
+    "roadColor": "#60706A",
     "internalLineWidth": 1.0,
-    "roadLineWidth": 3.0,
+    "roadLineWidth": 2.5,
     "defaultLocalZoom": 5.0
   }
 }

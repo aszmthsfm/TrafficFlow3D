@@ -1,6 +1,9 @@
 #pragma once
 #include <QWidget>
-#include <QTextEdit>
+#include "Types.h"
+
+class QLabel;
+class QTextEdit;
 
 class InfoPanel : public QWidget {
     Q_OBJECT
@@ -8,9 +11,13 @@ public:
     explicit InfoPanel(QWidget* parent = nullptr);
 
 public slots:
-    // 提供一个槽函数来接收文本更新
-    void updateInfo(const QString& info);
+    void updateTrafficStats(const TrafficStats& stats);
+    void updateVehicleInfo(const QString& info);
 
 private:
-    QTextEdit* m_textEdit;
+    QLabel* m_lblVehicles = nullptr;
+    QLabel* m_lblAvgSpeed = nullptr;
+    QLabel* m_lblMaxSpeed = nullptr;
+    QLabel* m_lblStopped = nullptr;
+    QTextEdit* m_textEdit = nullptr;
 };

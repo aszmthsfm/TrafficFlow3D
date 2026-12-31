@@ -4,12 +4,9 @@
 #include <QPointF>
 #include <QColor>
 
-// --- 基础数据结构 ---
-// 从 MapData.h 剥离出来，打破循环依赖
-
 struct Lane {
     QString id;
-    float width;
+    float width = 3.0f;
     QVector<QPointF> shape;
 };
 
@@ -28,20 +25,26 @@ struct Junction {
 
 struct Vehicle {
     QString id;
-    float x;
-    float y;
-    float angle;  // 对应 JSON 中的 heading
-    float length;
-    float width;
+    float x = 0.0f;
+    float y = 0.0f;
+    float angle = 0.0f;
+    float length = 4.5f;
+    float width = 1.8f;
     QColor color;
 
-    // 以下字段在回放模式下可能仅用于显示
     QString currentEdgeId;
-    int currentLaneIndex;
-    int currentShapeIndex;
-    float speed;
+    int currentLaneIndex = 0;
+    int currentShapeIndex = 0;
+    float speed = 0.0f;
     int stuckFrames = 0;
-
-    // 失联帧数计数器 (用于惯性导航)
     int missingFrames = 0;
+};
+
+struct TrafficStats {
+    int vehicleCount = 0;
+    int stoppedCount = 0;
+    float avgSpeed = 0.0f;
+    float maxSpeed = 0.0f;
+    int currentFrame = 0;
+    int totalFrames = 0;
 };
