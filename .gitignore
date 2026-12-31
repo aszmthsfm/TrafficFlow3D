@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Keep 3D vehicle models, ignore simulation frames
+Json/
+!assets/*.obj
